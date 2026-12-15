@@ -6,19 +6,19 @@
   "asset": {
     "name": "qimo-jiuxing-gongyi.zip",
     "url": "https://github.com/Mrli-lucky/qimo-jiuxing-gongyi/releases/latest/download/qimo-jiuxing-gongyi.zip",
-    "size": 300602237,
-    "sha256": "F21BE4C42E4160B6F8BBBDACC35395AF1230870974800DF46E8B6C8DF5387BE8",
+    "size": 300602205,
+    "sha256": "D53C2E284A0001F0D8C223B44108C18D9B73F5063D945C5196393F5B6E886A8C",
     "type": "application/zip"
   },
   "extract_to": [
-    { "name": "期末救星公益版.apk", "size": 355089107, "type": "android-package" },
-    { "name": "使用说明.txt", "size": 2975, "type": "text" }
+    { "name": "app-release.apk", "size": 355089107, "type": "android-package" },
+    { "name": "readme.txt", "size": 2975, "type": "text" }
   ],
   "notes": [
     "URL 稳定：releases/latest/download/ 永远指向最新版",
     "无需认证，公网直接 GET",
     "有 302 跳转，curl 必须带 -L",
     "断点续传：curl -L -C - -o <file> <url>",
-    "压缩包根目录直接是 2 个文件，无子目录，文件名 UTF-8"
+    "压缩包根目录直接是 2 个文件，无子目录，文件名全 ASCII"
   ]
 }

@@ -4,7 +4,7 @@
 
 | 名称 | 大小 | 类型 |
 |---|---|---|
-| `qimo-jiuxing-gongyi.zip` | 300,602,237 字节（286.68 MB） | ZIP 压缩包 |
+| `qimo-jiuxing-gongyi.zip` | 300,602,205 字节（286.68 MB） | ZIP 压缩包 |
 
 ## 下载
 
@@ -17,7 +17,7 @@ https://github.com/Mrli-lucky/qimo-jiuxing-gongyi/releases/latest/download/qimo-
 ## 校验
 
 ```
-SHA-256: F21BE4C42E4160B6F8BBBDACC35395AF1230870974800DF46E8B6C8DF5387BE8
+SHA-256: D53C2E284A0001F0D8C223B44108C18D9B73F5063D945C5196393F5B6E886A8C
 ```
 
 ```powershell
@@ -27,8 +27,8 @@ Get-FileHash .\qimo-jiuxing-gongyi.zip -Algorithm SHA256
 ## 解压后内容
 
 ```
-期末救星公益版.apk
-使用说明.txt
+app-release.apk     355,089,107 字节
+readme.txt          2,975 字节
 ```
 
 ---
